@@ -16,6 +16,7 @@ build/
 
 # 非公開ユーティリティ
 scripts/
+prototype/
 
 # エディタ
 .vscode/
