@@ -1,0 +1,30 @@
+# 仮想環境
+.venv/
+
+# Python キャッシュ
+__pycache__/
+*.py[cod]
+
+# データベース (ユーザーデータ)
+*.db
+*.lock
+
+# ビルド / 配布物
+dist/
+build/
+*.egg-info/
+
+# 非公開ユーティリティ
+scripts/
+
+# エディタ
+.vscode/
+.idea/
+*.code-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude Code
+.claude/
