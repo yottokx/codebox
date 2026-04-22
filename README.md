@@ -12,7 +12,7 @@ Python スニペットをその場で実行・管理するデスクトップア�
 ## インストール
 
 ```bash
-git clone https://github.com/yourname/codebox.git
+git clone https://github.com/yottokx/codebox.git
 cd codebox
 python -m venv .venv
 .venv\Scripts\activate
